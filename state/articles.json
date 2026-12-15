@@ -659,466 +659,6 @@
     "summarized": false
   },
   {
-    "id": "9a95208c8126ab8e",
-    "title": "Kotlin 2.4.20 Is Here — It Quietly Fixes the Thing That’s Been Annoying You",
-    "url": "https://medium.com/@sixtinbydizora/kotlin-2-4-20-is-here-it-quietly-fixes-the-thing-thats-been-annoying-you-cf1a310954b9?source=rss------kotlin-5",
-    "date": "2026-09-15",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "A no-fluff breakdown of what’s new, what’s stable, and what actually matters for your Android build. Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "182ac199d99cb1ab",
-    "title": "onBackPressed() Stops Being Called When You Target Android 16",
-    "url": "https://blog.stackademic.com/onbackpressed-stops-being-called-when-you-target-android-16-0d091980c3d1?source=rss------kotlin-5",
-    "date": "2026-09-15",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "If your app targets API 36 and runs on an Android 16 device, onBackPressed() is not called. KEYCODE_BACK is not dispatched to onKeyDown()… Continue reading on Stackademic »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "de7b7cb136a15b93",
-    "title": "Android 17 vs iOS 27: What Actually Changed for Us Developers",
-    "url": "https://medium.com/@sixtinbydizora/android-17-vs-ios-27-what-actually-changed-for-us-developers-03700680c929?source=rss------kotlin-5",
-    "date": "2026-09-15",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "A no-fluff breakdown of the new APIs, breaking changes, and privacy rules you need to know before your next release. Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "d9b29eff8c148e9b",
-    "title": "Android Development in 2026: Everything That Changed",
-    "url": "https://medium.com/@androidlab/android-development-in-2026-everything-that-changed-88d0192379ff?source=rss------kotlin-5",
-    "date": "2026-09-15",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "From Kotlin 2.2’s context parameters to Compose’s Grid API — a real dev’s field notes on the year Android finally grew up. Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "b37bed04ef3408c3",
-    "title": "Android Application Components: The 4 Building Blocks of Every App",
-    "url": "https://medium.com/@abilioit18/android-application-components-the-4-building-blocks-of-every-app-c9e8675a1573?source=rss------kotlin-5",
-    "date": "2026-09-15",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "Every Android app you’ve ever opened is built from the same four pieces: Activities, Services, Broadcast Receivers, and Content Providers… Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "512be98d5b4892a0",
-    "title": "Kotlin — toLong() vs roundToLong()",
-    "url": "https://medium.com/@jiahaoliuliu/kotlin-tolong-vs-roundtolong-4eec09e9243d?source=rss------kotlin-5",
-    "date": "2026-09-15",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "In Kotlin, writing val price = 0.29 gives you a Double. That looks convenient for representing €0.29, but converting it to cents can… Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "083d29483104b770",
-    "title": "Sharing Business Logic Between iOS and Android with KMP",
-    "url": "https://medium.com/@androidlab/sharing-business-logic-between-ios-and-android-with-kmp-08b73ed75cd5?source=rss------kotlin-5",
-    "date": "2026-09-15",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "How Kotlin Multiplatform lets your Swift-thinking brain write logic once and ship it on both iOS and Android. Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "f0a6edf906889793",
-    "title": "Custom Android App Development Services That Scale",
-    "url": "https://ahmadzee26.medium.com/custom-android-app-development-services-that-scale-afa7b951512f?source=rss------kotlin-5",
-    "date": "2026-09-15",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "The first Android app we inherit is rarely broken because someone forgot to build a screen. It is usually broken because the decisions… Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "6e1a4427df60ed1c",
-    "title": "Jetpack Navigation 3: What’s New for Compose",
-    "url": "https://medium.com/@atulsmart1996/jetpack-navigation-3-whats-new-for-compose-88642a33767f?source=rss------kotlin-5",
-    "date": "2026-09-15",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "Introduction Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "9889729e23c5e8a1",
-    "title": "I Prepared for a Senior Android Interview at a Ride-Hailing Company.",
-    "url": "https://saif-khan09.medium.com/i-prepared-for-a-senior-android-interview-at-a-ride-hailing-company-41b1154a75b1?source=rss------kotlin-5",
-    "date": "2026-09-15",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "Most Android interview prep lists are useless. They ask you to define an Activity. Real interviews ask why your app drains the battery. Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "25b3b143fba376a5",
-    "title": "How to Check an APK Before Installing It on Android",
-    "url": "https://medium.com/@emaansaleem071104/how-to-check-an-apk-before-installing-it-on-android-9f85b8c223a0?source=rss------android-5",
-    "date": "2026-09-15",
-    "source_id": "medium-android-tag",
-    "excerpt": "Installing an APK can be useful when an app or game isn’t available through your usual app store. However, before installing any APK file… Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "450db578c5367530",
-    "title": "Turn off your duress PIN before you fly",
-    "url": "https://medium.com/@blogstacker/turn-off-your-duress-pin-before-you-fly-7f141257ccbd?source=rss------android-5",
-    "date": "2026-09-15",
-    "source_id": "medium-android-tag",
-    "excerpt": "Sunday night, sat on the floor because the sofa had washing on it, I went into Settings on my Pixel and switched off a feature I’d been… Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "a0c7c6cc1821f7ca",
-    "title": "Shopify Just Left React Native for Native Code.",
-    "url": "https://medium.com/@harisbaig100/shopify-just-left-react-native-for-native-code-f968d90b4e3f?source=rss------android-5",
-    "date": "2026-09-15",
-    "source_id": "medium-android-tag",
-    "excerpt": "Shopify spent five years telling everyone React Native was the right call. Shared code across iOS and Android, non-mobile developers… Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "6c2e22d678a2cfdd",
-    "title": "Infinity CM2AW Allwinner v1.02 Free Download",
-    "url": "https://medium.com/@chaudharyuzair802/infinity-cm2aw-allwinner-v1-02-free-download-3b70650f1c19?source=rss------android-5",
-    "date": "2026-09-15",
-    "source_id": "medium-android-tag",
-    "excerpt": "Download Link: https://go.cyberslinks.com/r.php?id=AoRZ28 Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "d159c6985c035d7c",
-    "title": "v1.12.1+dev4808: Details",
-    "url": "https://github.com/JetBrains/compose-multiplatform/releases/tag/v1.12.1%2Bdev4808",
-    "date": "2026-09-15",
-    "source_id": "lib-compose-multiplatform",
-    "excerpt": "org.jetbrains.compose. : :1.12.1+dev4808",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "e386b48fadfed6e3",
-    "title": "2.4.0-rc2",
-    "url": "https://github.com/sqldelight/sqldelight/releases/tag/2.4.0-rc2",
-    "date": "2026-09-15",
-    "source_id": "lib-sqldelight",
-    "excerpt": "Version 2.4.0-rc2",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "5393b9e7131209ef",
-    "title": "My app has been stuck at 0 organic downloads — what am I doing wrong?",
-    "url": "https://www.reddit.com/r/androiddev/comments/1wgwm9b/my_app_has_been_stuck_at_0_organic_downloads_what/",
-    "date": "2026-09-15",
-    "source_id": "reddit-androiddev",
-    "excerpt": "Hi everyone, I recently published my first Android game on Google Play, and I'm struggling with something I didn't really expect: the app is basically stuck at 0 organic downloads. I'm not expecting hundreds or thousands of installs, especially for a new app with no existing audience, but I thought I would at least see a few organic installs over time. So far, almost all the installs I've had came from people I know or from testing. I'm getting essentially no discovery from Google Play itself. I",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "e28de0d3d1495e31",
-    "title": "The layers of verifiable proof behind a solo Android security app, not asking anyone to trust me",
-    "url": "https://www.reddit.com/r/androiddev/comments/1wgux5k/the_layers_of_verifiable_proof_behind_a_solo/",
-    "date": "2026-09-15",
-    "source_id": "reddit-androiddev",
-    "excerpt": "I'm a solo developer building Egidio, an Android app that detects scam calls and messages. I want to lay out something I have never put in one place before, the layers of proof the app is built on, in the order I added them. The first layer is architectural. No content of a call, SMS, or message ever leaves the phone. Two optional features, family mode and referrals, talk to my server only if a user turns them on. Outside of that, on a fresh install, the only thing that leaves the device is Goog",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "8cf51e686d669af5",
-    "title": "NeoShell — native Android client + Python server to control your PC over Wi-Fi",
-    "url": "https://www.reddit.com/r/androiddev/comments/1wgs4ns/neoshell_native_android_client_python_server_to/",
-    "date": "2026-09-15",
-    "source_id": "reddit-androiddev",
-    "excerpt": "Hey r/androiddev , I built NeoShell — a native Android app that lets you control a Windows PC over local Wi-Fi. Desktop side is Python + PyQt6. Some technical bits that might be interesting: - QR pairing: encoding IP + port + auth key into a QR that the Android app reads. Had to tweak the format for cross-compat between Python server and Android client. - CORS: getting the native Android client to talk reliably to a local Python server took some fiddling. - PyInstaller: fixed a _MEI temp directo",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "16e3cfa108796bce",
-    "title": "Intercept live incoming call and ask questions and reject call if incorrect answer, how to implement this for Android?",
-    "url": "https://www.reddit.com/r/androiddev/comments/1wgtp3q/intercept_live_incoming_call_and_ask_questions/",
-    "date": "2026-09-15",
-    "source_id": "reddit-androiddev",
-    "excerpt": "Use case: block spam callers Here is a sample of how this goes ``` Caller: hi I am angel from XYZ spam company blah blah blah You: (automated voice) Who are you trying to reach Caller: ABC You: (validates ABC) You: (automated voice) What is the password to reach abc? Caller: gjskfnsg You: incorrect password CALL BLOCKED and DROPPED ``` How do you intercept a live call to accomplish this user can set their own questions / own criteria block calls if criteria fails accept calls if criteria success",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "5d1a6258e8beb2b9",
-    "title": "I Made an Android Developer Roadmap — What Would You Add or Change?",
-    "url": "https://www.reddit.com/r/androiddev/comments/1wgtfu1/i_made_an_android_developer_roadmap_what_would/",
-    "date": "2026-09-15",
-    "source_id": "reddit-androiddev",
-    "excerpt": "#Android #AndroidDev #Kotlin #JetpackCompose #Programming submitted by /u/Melodic-Owl-877 [link] [comments]",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "5290a6e0a568f44a",
-    "title": "Could Kotlin Multiplatform Finally Become Google’s Real Cross-Platform Answer?",
-    "url": "https://medium.com/@sixtinbydizora/could-kotlin-multiplatform-finally-become-googles-real-cross-platform-answer-c4c86e868df5?source=rss------kotlin-5",
-    "date": "2026-09-16",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "Google’s been quietly betting bigger on KMP — here’s what that could mean for Android devs like us. Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "9633231b6d67a157",
-    "title": "Google Just Copied Apple’s Playbook And Android Devs Have Until Sept 30 to Catch Up",
-    "url": "https://medium.com/@androidlab/google-just-copied-apples-playbook-and-android-devs-have-until-sept-30-to-catch-up-fe2840460c55?source=rss------kotlin-5",
-    "date": "2026-09-16",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "Android developer verification isn’t full lockdown mode yet, but it’s the beginning of the end for “just sideload it.” Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "65f74cd7427744ea",
-    "title": "An AI Coding Agent That Can Really Write Kotlin?",
-    "url": "https://medium.com/@androidlab/an-ai-coding-agent-that-can-really-write-kotlin-aeb231b855a9?source=rss------kotlin-5",
-    "date": "2026-09-16",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "I evaluate four established AI coding assistants with real Kotlin code — coroutines, sealed classes and all. Only one didn’t embarrass… Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "95faefdab6a01bb2",
-    "title": "Kotlin Classes, Objects, Constructors, break & continue",
-    "url": "https://medium.com/@aiat-college/kotlin-classes-objects-constructors-break-continue-e0336df71749?source=rss------kotlin-5",
-    "date": "2026-09-16",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "Authors : R.Ramya , S.P.Vetrivalan (SDML II Year Students) Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "adb4a5a4307c4e58",
-    "title": "Compose Multiplatform Part 7: Making It Actually Feel Like iOS",
-    "url": "https://medium.com/@ramadan123sayed/compose-multiplatform-part-7-making-it-actually-feel-like-ios-e873800edd9a?source=rss------kotlin-5",
-    "date": "2026-09-16",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "Safe areas, the keyboard, gestures, haptics — what an iOS engineer notices in ten seconds. Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "9531a3bdb0f0e844",
-    "title": "Is it ok to break structured concurrency?",
-    "url": "https://medium.com/kotlin-academy/is-it-ok-to-break-structured-concurrency-8fd1e7c57da2?source=rss------kotlin-5",
-    "date": "2026-09-16",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "Hello Friend, Continue reading on kt.academy »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "437dc9ac5346607d",
-    "title": "Kotlin 2.4.10 for Android Developers: What Actually Changes in Your Code",
-    "url": "https://medium.com/@bineesh256/kotlin-2-4-10-for-android-developers-what-actually-changes-in-your-code-04807a9c24a9?source=rss------kotlin-5",
-    "date": "2026-09-16",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "A Kotlin release is more interesting when you can connect it to code you already write: a ViewModel exposing state, a repository receiving… Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "3b55ff5929db08a1",
-    "title": "Understanding Android CLI: Commands, Agents, Tools, Context, and Execution",
-    "url": "https://ravirawal13.medium.com/understanding-android-cli-commands-agents-tools-context-execution-596968f5d611?source=rss------kotlin-5",
-    "date": "2026-09-16",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "A practical mental model for understanding how Android CLI connects commands, tools, context, agents, execution, and feedback. Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "38f96b4c93ea7a6c",
-    "title": "Android Dev: 2 Years In — \nLet’s Start From the\nBeginning",
-    "url": "https://medium.com/@donathomastp/android-dev-2-years-in-lets-start-from-the-beginning-1263b2cff431?source=rss------kotlin-5",
-    "date": "2026-09-16",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "A beginner-friendly journey through Android, one version at a\ntime. Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "d8fc20c992a10c2d",
-    "title": "Como tiramos relatórios de 500 mil linhas do OutOfMemoryError (sem reescrever tudo)",
-    "url": "https://medium.com/@Braulio_Carvalho/como-tiramos-relat%C3%B3rios-de-500-mil-linhas-do-outofmemoryerror-sem-reescrever-tudo-046a68537a42?source=rss------kotlin-5",
-    "date": "2026-09-16",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "Pense em uma aplicação extremamente crítica onde qualquer vacilo com vazamento de memória, GC overload (stop-the-world), OutOfMemoryError… Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "5d4114da44bd5f6f",
-    "title": "Guide to Show Your App Notifications on Android Devices",
-    "url": "https://medium.com/pickme-engineering-blog/guide-to-show-your-app-notifications-on-android-devices-9ebbeb833c85?source=rss------android-5",
-    "date": "2026-09-16",
-    "source_id": "medium-android-tag",
-    "excerpt": "A practical guide to creating Android notifications with Kotlin and Jetpack Compose Continue reading on The PickMe Engineering Blog »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "92081906caaf74e4",
-    "title": "How I Handle PDFs in Flutter: Generate, Preview, Print, and Share",
-    "url": "https://medium.com/@ankii8946/how-i-handle-pdfs-in-flutter-generate-preview-print-and-share-9cde738288d5?source=rss------android-5",
-    "date": "2026-09-16",
-    "source_id": "medium-android-tag",
-    "excerpt": "When we build a Flutter app most of our work usually revolves around screens, APIs, forms, lists, and user interactions. Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "6b9b16e0c4b493f2",
-    "title": "The 10 Traps Behind Your Phone Addiction",
-    "url": "https://medium.com/write-your-world/the-10-traps-behind-your-phone-addiction-b3dec3248d3f?source=rss------android-5",
-    "date": "2026-09-16",
-    "source_id": "medium-android-tag",
-    "excerpt": "How social media apps use endless scrolling, notifications, streaks, algorithms, and psychological triggers to keep you coming back. Continue reading on Write Your World »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "e8b763f6247025cc",
-    "title": "Why Your Android Emulator Capacity Test Is Probably Wrong",
-    "url": "https://medium.com/@ugetexofax58/why-your-android-emulator-capacity-test-is-probably-wrong-5ad4bae06dcc?source=rss------android-5",
-    "date": "2026-09-16",
-    "source_id": "medium-android-tag",
-    "excerpt": "Idle windows do not tell you how many Android instances your workflow can actually support. Test the job, not the launch count. Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "50e932f8ef45c3c4",
-    "title": "Auditing Mobile Game Packages: How to Spot Spyware Permissions in Sideloaded Android Apps",
-    "url": "https://medium.com/@subwaysuerfersmod/auditing-mobile-game-packages-how-to-spot-spyware-permissions-in-sideloaded-android-apps-ed93b9a5b55a?source=rss------android-5",
-    "date": "2026-09-16",
-    "source_id": "medium-android-tag",
-    "excerpt": "Inspecting AndroidManifest.xml, identifying high-risk declarations, and verifying safe endless runner packages. Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "0b2e8437796a5c7a",
-    "title": "999V Game APK Download — Latest Version for Android 2026",
-    "url": "https://medium.com/@pkrgameapk/999v-game-apk-download-latest-version-for-android-2026-484982e53b0b?source=rss------android-5",
-    "date": "2026-09-16",
-    "source_id": "medium-android-tag",
-    "excerpt": "999V Game is an Android gaming platform that brings different entertainment options together in one application. Users searching for the… Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "e436f0cf64590163",
-    "title": "Redmi Note 17 Pro Max 5G Packs a 10,000mAh Battery Into an 8.65mm Body",
-    "url": "https://medium.com/@unboxdailyhq/redmi-note-17-pro-max-5g-packs-a-10-000mah-battery-into-an-8-65mm-body-bae3b03e6731?source=rss------android-5",
-    "date": "2026-09-16",
-    "source_id": "medium-android-tag",
-    "excerpt": "edmi’s revived Pro Max Note flagship combines a huge 10,000mAh battery, 100W charging, Snapdragon silicon and an India sale date of… Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "af8a834e96a1b4dd",
-    "title": "Sony Xperia 10 VIII goes official",
-    "url": "https://medium.com/@corpoupdates/sony-xperia-10-viii-goes-official-a00bef8c4a6c?source=rss------android-5",
-    "date": "2026-09-16",
-    "source_id": "medium-android-tag",
-    "excerpt": "Sony’s Xperia 10 VIII Focuses on Everyday Use, Bright OLED and Long Support Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "3c328855ca620107",
-    "title": "My life before & after automated testing",
-    "url": "https://blog.danlew.net/2026/09/15/my-life-before-after-automated-testing/",
-    "date": "2026-09-15",
-    "source_id": "dan-lew",
-    "excerpt": "It’s hard for me to overstate how much my coding has improved since embracing automated testing. And yet, I used to think of it as a waste of time! This post is for my former self, demonstrating why I embrace the practice now. Allow me to demonstrate with",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "b23609f78b7e684a",
-    "title": "v1.12.1+dev4819: Details",
-    "url": "https://github.com/JetBrains/compose-multiplatform/releases/tag/v1.12.1%2Bdev4819",
-    "date": "2026-09-15",
-    "source_id": "lib-compose-multiplatform",
-    "excerpt": "org.jetbrains.compose. : :1.12.1+dev4819 org.jetbrains.androidx.navigation3:navigation3-*:1.1.2+dev4819",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "3a75c69d63d2e704",
-    "title": "v1.12.1+dev4817: Details",
-    "url": "https://github.com/JetBrains/compose-multiplatform/releases/tag/v1.12.1%2Bdev4817",
-    "date": "2026-09-15",
-    "source_id": "lib-compose-multiplatform",
-    "excerpt": "org.jetbrains.compose. : :1.12.1+dev4817 org.jetbrains.androidx.navigation3:navigation3-*:1.1.2+dev4817",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "c5873bb8b8862086",
-    "title": "Built the OCR/parsing pipeline for a personal doc vault app — curious how other devs would've handled the date extraction problem",
-    "url": "https://www.reddit.com/r/androiddev/comments/1whp34o/built_the_ocrparsing_pipeline_for_a_personal_doc/",
-    "date": "2026-09-16",
-    "source_id": "reddit-androiddev",
-    "excerpt": "I built Goffer, an Android app that stores personal documents (leases, insurance, bills, IDs) and uses an LLM to answer questions about them with citations back to the source page. The part that took longest wasn't the chat UI, it was reliably extracting structured dates from wildly inconsistent PDF and photo layouts, then deciding which extracted date actually matters enough to become a reminder versus just noise. Scanned photos of paperwork with skew and bad lighting made straight OCR unreliab",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "4dd67008f486f611",
-    "title": "Made a new Compose Multiplatform library for MDI icons",
-    "url": "https://www.reddit.com/r/androiddev/comments/1wgyccf/made_a_new_compose_multiplatform_library_for_mdi/",
-    "date": "2026-09-15",
-    "source_id": "reddit-androiddev",
-    "excerpt": "I made a new library, https://github.com/TimoPtr/mdi-icons , to replace Android-Iconics in the Home Assistant Android app . Iconics is in maintenance mode, and its community-material typeface is stuck on an MDI release from 2022 and only Android. It's my first Compose Multiplatform library, and I'm quite happy with how it turned out: The full MDI catalog (7,447 icons) as Compose `ImageVector`s, on Android, iOS, desktop, JS and wasm Compile-time accessors like Mdi.HomeAssistant , plus lookup by n",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "031fee62ecff8bb7",
-    "title": "I spent my weekends building a library to fix flaky Jetpack Compose tests. It captures screenshots on failure and dumps semantics trees automatically. Looking for hobbyist feedback!",
-    "url": "https://www.reddit.com/r/androiddev/comments/1whidr5/i_spent_my_weekends_building_a_library_to_fix/",
-    "date": "2026-09-16",
-    "source_id": "reddit-androiddev",
-    "excerpt": "Hi everyone, I’ve been working on a hobby project lately called UI Automation Engine . It started because I was genuinely frustrated with how fragile my Jetpack Compose tests were especially when dealing with animations, scrolling, and trying to debug CI failures without any visual clues. I wanted a way to write tests that feel like \"user stories\" but are actually robust enough to not fail randomly. It’s an industrial-grade orchestration layer for Compose that focuses on flakiness , race conditi",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "ad66cf0e0279c026",
-    "title": "I built my Android app about 2 months ago, but I'm stuck on the hardest part: distribution",
-    "url": "https://www.reddit.com/r/androiddev/comments/1wh3k1t/i_built_my_android_app_about_2_months_ago_but_im/",
-    "date": "2026-09-15",
-    "source_id": "reddit-androiddev",
-    "excerpt": "​ I’ve been working on an Android app for the past few months, and I finished the first version around two months ago. The app itself is ready, but I still haven’t properly launched it. The biggest problem I’m facing isn’t development anymore. It’s distribution and getting real users. I can build the product, fix bugs, add features, and improve the UI — but when it comes to answering: - Where do I find my first users? - How do I get people to actually discover the app? - Which channels are worth",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
     "id": "1c55698d768bd180",
     "title": "Kotlin’s Future Goes Far Beyond Android",
     "url": "https://medium.com/@androidlab/kotlins-future-goes-far-beyond-android-7073f5009a98?source=rss------kotlin-5",
@@ -1185,36 +725,6 @@
     "date": "2026-09-17",
     "source_id": "medium-kotlin-tag",
     "excerpt": "Practical Kotlin examples for managing state, events, workflows, device communication, business rules, and object collaboration without… Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "8f91755d65e3f789",
-    "title": "Kotlin collection operators — groupBy vs associateBy",
-    "url": "https://medium.com/@jiahaoliuliu/kotlin-collection-operators-groupby-vs-associateby-1bd0eee9492f?source=rss------kotlin-5",
-    "date": "2026-09-16",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "Kotlin’s standard library provides useful functions for working with collections. For example, filter() keeps elements that match a… Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "5cae16536f7630f4",
-    "title": "Pineapple on Pizza: A Developer’s Guide to the Native vs. Cross-Platform Debate",
-    "url": "https://medium.com/@cuteFlame/pineapple-on-pizza-a-developers-guide-to-the-native-vs-cross-platform-debate-e3a16d90192b?source=rss------kotlin-5",
-    "date": "2026-09-16",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "Introduction Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "83d44d778c87dbd7",
-    "title": "FLAG_SECURE does not blank the screenshot. It refuses to take one.",
-    "url": "https://blog.stackademic.com/flag-secure-does-not-blank-the-screenshot-it-refuses-to-take-one-839fe5135b76?source=rss------kotlin-5",
-    "date": "2026-09-16",
-    "source_id": "medium-kotlin-tag",
-    "excerpt": "Measured on my own release build: 0 bytes against 883 KB, the three dialogs I was wrong about, and the five ways past the flag that are… Continue reading on Stackademic »",
     "date_uncertain": false,
     "summarized": false
   },
@@ -1299,16 +809,6 @@
     "summarized": false
   },
   {
-    "id": "15d2a2947d3c54ee",
-    "title": "16 September 2026 Artifact Wave",
-    "url": "https://commonsware.com/blog/2026/09/16/jetpack-artifact-wave.html",
-    "date": "2026-09-16",
-    "source_id": "commonsware",
-    "excerpt": "Here is what we got as new Jetpack artifacts this week!",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
     "id": "98f6cf27f7c9056d",
     "title": "v1.13.0-alpha02+dev4828: Details",
     "url": "https://github.com/JetBrains/compose-multiplatform/releases/tag/v1.13.0-alpha02%2Bdev4828",
@@ -1329,62 +829,12 @@
     "summarized": false
   },
   {
-    "id": "6e01acaeb4389e89",
-    "title": "Tired of Android Emulator eating 8 GB of RAM? avdslim drops it to ~1.5 GB with 1.5s boots (Zero broken Firebase Auth / FCM)",
-    "url": "https://www.reddit.com/r/androiddev/comments/1whu9a8/tired_of_android_emulator_eating_8_gb_of_ram/",
-    "date": "2026-09-16",
-    "source_id": "reddit-androiddev",
-    "excerpt": "Hey everyone, If you build apps on a Mac, you probably know this exact feeling: You’ve got your IDE open, a few browser tabs, maybe a build running, and the moment you launch an Android emulator, your laptop starts lagging and the fans spin up. A while ago I checked Activity Monitor to see what was going on, and saw the emulator casually hogging 7 to 8 GB of RAM all by itself. On a 16 GB MacBook, that basically leaves zero breathing room for anything else. I got tired of my machine crawling, so ",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "9f2717d145323585",
-    "title": "I built Mugshot, a screenshot testing library where each test is one annotation on a Compose preview you already have",
-    "url": "https://www.reddit.com/r/androiddev/comments/1wi56w0/i_built_mugshot_a_screenshot_testing_library/",
-    "date": "2026-09-16",
-    "source_id": "reddit-androiddev",
-    "excerpt": "A Compose project tends to collect a lot of @Preview functions that describe exactly how each screen should look, and usually nothing checks them. Screenshot tests would, but the usual setup means writing a test class, listing every screen in it, and remembering to add new ones. Coverage tends to stop at the screens someone thought of first. So I made Mugshot . It started as a fork of Paparazzi and has grown into its own library. You put an annotation on a preview: @Mugshot @Preview @Composable ",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "0ccf45a9a6a76ffd",
-    "title": "Create stunning screenshots and recordings with open source rPlayHub",
-    "url": "https://www.reddit.com/r/androiddev/comments/1wi20uh/create_stunning_screenshots_and_recordings_with/",
-    "date": "2026-09-16",
-    "source_id": "reddit-androiddev",
-    "excerpt": "rPlayHub is aware of gyroscope and hinge sensors, so it can generate stunning illustrations for your android apps, like those professional ones in play store. Hero view is a typical style, for example. rPlayHub Fold View rPlayHub Hero screnshot rPlayHub for Android on GitHub submitted by /u/huisinro [link] [comments]",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "7808a692229bcf52",
-    "title": "Android Studio Rabbit 1 RC 1 now available",
-    "url": "https://www.reddit.com/r/androiddev/comments/1whzmfk/android_studio_rabbit_1_rc_1_now_available/",
-    "date": "2026-09-16",
-    "source_id": "reddit-androiddev",
-    "excerpt": "submitted by /u/androidtoolsbot [link] [comments]",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
     "id": "ebaac7e03f0b6a88",
     "title": "Introducing the AndroidX Security State Libraries: A Unified View of Device Security",
     "url": "https://android-developers.googleblog.com/2026/09/introducing-androidx-security-state-libraries.html",
     "date": "2026-09-17",
     "source_id": "android-developers-blog",
     "excerpt": "Posted by Maunik Shah, Staff Software Engineer, Alec Garcia, Software Engineer, and Joseph Yong, Technical Program Manager At Android, we are constantly working to provide developers and enterprise partners with the data they need to keep devices protected. Today, we're thrilled to announce the stable release of the AndroidX Security State version 1.1.0 and Security State Provider version 1.0.0 libraries which provides a centralized mechanism designed to bring further transparency to the compreh",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "6f95035bf3866513",
-    "title": "Android Bench 2.0: Pushing the frontier with challenging long-horizon tasks",
-    "url": "https://android-developers.googleblog.com/2026/09/android-bench-2-long-horizon-tasks.html",
-    "date": "2026-09-16",
-    "source_id": "android-developers-blog",
-    "excerpt": "Posted by Matthew McCullough, VP, Product Management, Android Developer When we first launched Android Bench, we built a rigorous foundation for evaluating how large language models (LLMs) assist developers with real-world Android tasks. As AI models and agents rapidly evolve, we’ve been updating our methodology, such as aligning our benchmark framework with the Harbor framework . Today we’re releasing the first set of long-horizon tasks (LHT) , which are tasks of great complexity that take an e",
     "date_uncertain": false,
     "summarized": false
   },
@@ -24895,6 +24345,266 @@
     "date": "2026-12-13",
     "source_id": "medium-android-tag",
     "excerpt": "Watch Full Video: [ https://youtu.be/98kVSwpr2nU ] Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "062e9b0c176eff6a",
+    "title": "Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support",
+    "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/",
+    "date": "2026-12-14",
+    "source_id": "kotlin-blog",
+    "excerpt": "Kotlin Toolchain 0.15 is a small but important update, allowing you to consume dependencies in the KAR format. Install Kotlin Toolchain Or try this prompt in your favorite agent: Create a new Kotlin Multiplatform app for Android, iOS, desktop, and web with the Kotlin Toolchain CLI (https://kotlin-toolchain.org/latest). Copy To access the latest Kotlin Toolchain features […]",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "0aa213d8fbc6cf23",
+    "title": "Compose Multiplatform Turns 5: Stories From the Team and the Community",
+    "url": "https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/",
+    "date": "2026-12-14",
+    "source_id": "kotlin-blog",
+    "excerpt": "Compose Multiplatform turns five this year! One of the earliest signs that developers wanted to bring Compose Multiplatform to iOS came before the team had even announced it was working on a prototype. The team developed the iOS port in the open in 2022, using the name uikitMain for the source set to avoid drawing […]",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "736718f54f34f57c",
+    "title": "The State of PHP 2026: Key Insights",
+    "url": "https://blog.jetbrains.com/phpstorm/2026/12/the-state-of-php-2026-key-insights/",
+    "date": "2026-12-14",
+    "source_id": "jetbrains-blog",
+    "excerpt": "Between June and October 2026, around 6,500 respondents took part in the State of PHP survey by The PHP Foundation and JetBrains, telling us how they work with PHP. We’ve analyzed the responses and pulled out the most significant details. If your work or your product depends on PHP, or if you’re just interested in […]",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "11ded322797cf9c0",
+    "title": "Every app has a “first time” problem. Here’s how I test mine",
+    "url": "https://proandroiddev.com/every-app-has-a-first-time-problem-heres-how-i-test-mine-7352468bd3ef?source=rss----c72404660798---4",
+    "date": "2026-12-13",
+    "source_id": "proandroiddev",
+    "excerpt": "How I retest one-time screens without clearing app data Photo by JJ Ying on Unsplash Testing a flow users only see once “Onboarding behaviour doesn’t match the defined business rules” I know the onboarding flow. The problem is that my test device has already been through it. To see it again, I have to clear the app’s data, sign back in, complete 2FA, and navigate back to the flow. Then I have to do it all again for the next test. A lot of work for one screen to appear. And the next test sends us",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "1239a612de87052c",
+    "title": "Android 18 Beta 1: What Changed and What You Need to Do",
+    "url": "https://proandroiddev.com/android-18-beta-1-what-changed-and-what-you-need-to-do-c9e58d7f73fe?source=rss----c72404660798---4",
+    "date": "2026-12-13",
+    "source_id": "proandroiddev",
+    "excerpt": "Cover image by the author TL;DR Android 18 Beta 1 landed on 4 Dec 2026. It is API level 38, the one big SDK release of the year, and it is the release that carries planned app-breaking behavior changes. Platform Stability is targeted for February 2027. That is when the APIs and app-facing behaviors lock, so that is your real deadline to find problems. The theme of this release is memory and runtime efficiency. If you only remember five things, remember these: Background services now get soft mem",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "5566a8de97b3caef",
+    "title": "Why Offline-First Android Apps Still Lose User Writes",
+    "url": "https://proandroiddev.com/why-offline-first-android-apps-still-lose-user-writes-7a83e3e7c3c9?source=rss----c72404660798---4",
+    "date": "2026-12-13",
+    "source_id": "proandroiddev",
+    "excerpt": "Why Boolean “dirty” Flags Quietly Lose Offline Writes on Android (And the Outbox Fix) Every Android engineer who has built an offline-first feature starts with the same schema: add a dirty: Boolean column to a Room entity, enqueue a WorkManager job with NetworkType.CONNECTED, flip dirty = false when the HTTP 200 comes back, and move on to the next ticket. It passes every happy-path check on office Wi-Fi. Then a user updates a record while stepping into an elevator, opens the screen twelve second",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "5192f9713e14c407",
+    "title": "[MM’s] Engineering Weekly #90 — Java’s Next Chapter",
+    "url": "https://marconak-matej.medium.com/mms-engineering-weekly-90-java-s-next-chapter-553031f9445b?source=rss------kotlin-5",
+    "date": "2026-12-14",
+    "source_id": "medium-kotlin-tag",
+    "excerpt": "Java’s roadmap, urgent patching, Spring AI agents and healthier engineering habits. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "011fa794849e8b30",
+    "title": "What Does reified Do in Kotlin?",
+    "url": "https://medium.com/@bymayankkumar/what-does-reified-do-in-kotlin-71b0987d20e1?source=rss------kotlin-5",
+    "date": "2026-12-14",
+    "source_id": "medium-kotlin-tag",
+    "excerpt": "In short: reified lets an inline function use its type T at runtime, so T::class, is T and as T work. The compiler does it by writing the… Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "83339cf4e031d20a",
+    "title": "Outreachy Blog #1: Introduce Yourself",
+    "url": "https://medium.com/@timothy_akanbi/outreachy-blog-1-introduce-yourself-c7c228ab52be?source=rss------kotlin-5",
+    "date": "2026-12-14",
+    "source_id": "medium-kotlin-tag",
+    "excerpt": "From Agricultural Engineering to building audio and video uploads for Wikimedia Commons Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "efffe06de9d0f363",
+    "title": "Choosing a better image file type and optimization",
+    "url": "https://medium.com/@pankaj.arrah/choosing-a-better-image-file-type-and-optimization-af98bcff53af?source=rss------kotlin-5",
+    "date": "2026-12-14",
+    "source_id": "medium-kotlin-tag",
+    "excerpt": "Let's just start with some fun facts Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "1a9766643cfcae9e",
+    "title": "The Deep Link Takes a url Parameter, and the WebView Hands It Your Session Token",
+    "url": "https://medium.com/penetration-testing-hub/the-deep-link-takes-a-url-parameter-and-the-webview-hands-it-your-session-token-ee93b27330a0?source=rss------kotlin-5",
+    "date": "2026-12-14",
+    "source_id": "medium-kotlin-tag",
+    "excerpt": "A fictional Android parcel-tracking app: an exported Activity, a loadUrl call and a JavaScript bridge, why startsWith isn’t a host check… Continue reading on Penetration Testing Hub »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "348172eb956c0343",
+    "title": "Google Play Contacts Permission Policy (Jan 2027): How to Switch to the Android Contact Picker",
+    "url": "https://medium.com/@vrushalidev/google-play-contacts-permission-policy-jan-2027-how-to-switch-to-the-android-contact-picker-50ee1cfc9626?source=rss------kotlin-5",
+    "date": "2026-12-14",
+    "source_id": "medium-kotlin-tag",
+    "excerpt": "If your Android app asks for READ_CONTACTS, January 27, 2027 is a date you should circle on your calendar. 📅 Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "f29086af00f2367c",
+    "title": "Resuming Downloads Safely in Kotlin Multiplatform (KMP)",
+    "url": "https://medium.com/@arungohil10.ag/resuming-downloads-safely-in-kotlin-multiplatform-kmp-c368b04af33e?source=rss------kotlin-5",
+    "date": "2026-12-14",
+    "source_id": "medium-kotlin-tag",
+    "excerpt": "Most “resume download” code works in every test and still ships a corruption bug. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "25024ea576e4184d",
+    "title": "Getting Started with Mobile App Development: What Should You Learn?",
+    "url": "https://medium.com/@m.shaheer1915/getting-started-with-mobile-app-development-what-should-you-learn-15aeb702e69f?source=rss------kotlin-5",
+    "date": "2026-12-14",
+    "source_id": "medium-kotlin-tag",
+    "excerpt": "Mobile applications have become an essential part of everyday life. From banking and shopping to education and communication, people rely… Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "0209d5fd40de5779",
+    "title": "Jank on the Cheap Phone: Tracing LazyColumn Stutter to Its Real Cause",
+    "url": "https://medium.com/@sivavishnu0705/jank-on-the-cheap-phone-tracing-lazycolumn-stutter-to-its-real-cause-28c3c2838154?source=rss------kotlin-5",
+    "date": "2026-12-14",
+    "source_id": "medium-kotlin-tag",
+    "excerpt": "Measure on the slow device, find the thread that missed the frame, then trace it back to the composable that caused it. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "566d744c1b05c0a5",
+    "title": "Multi-Pane Adaptive Layouts With Navigation 3: Ditching NavController’s Black Box on Android 17",
+    "url": "https://medium.com/@aslam.iit.ju41/multi-pane-adaptive-layouts-with-navigation-3-ditching-navcontrollers-black-box-on-android-17-ef91cdd3be7d?source=rss------kotlin-5",
+    "date": "2026-12-14",
+    "source_id": "medium-kotlin-tag",
+    "excerpt": "How Navigation 3 turns your back stack into a developer-owned SnapshotStateList so phone, tablet, and foldable list-detail transitions… Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "4d8b856fa1c4ffda",
+    "title": "I Kept Forgetting My Pelvic Floor Exercises, So I Built a Timer for Them",
+    "url": "https://medium.com/@AsadSumbul/i-kept-forgetting-my-pelvic-floor-exercises-so-i-built-a-timer-for-them-0abcd2add141?source=rss------android-5",
+    "date": "2026-12-14",
+    "source_id": "medium-android-tag",
+    "excerpt": "I didn’t have a motivation problem, exactly. I would remember my pelvic floor exercises in the shower, promise myself I would do them… Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "76e9a268e2b3c708",
+    "title": "NEW YEAR 2027 — MEGA SALE!",
+    "url": "https://medium.com/@hlahlou4/new-year-2027-mega-sale-628a0f8c1ecd?source=rss------android-5",
+    "date": "2026-12-14",
+    "source_id": "medium-android-tag",
+    "excerpt": "🔥🎆 NEW YEAR 2027 MEGA SALE! Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "4191689c6039e29d",
+    "title": "Staged Rollouts: How to Release Android Updates Safely",
+    "url": "https://medium.com/@testerstradeteam/staged-rollouts-how-to-release-android-updates-safely-8d813b997182?source=rss------android-5",
+    "date": "2026-12-14",
+    "source_id": "medium-android-tag",
+    "excerpt": "Release to a small percentage first, watch, then expand Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "a04aa630c4ae4474",
+    "title": "Your Parents Can’t Read the Numbers on Their Step Counter?",
+    "url": "https://medium.com/@espoon86/your-parents-cant-read-the-numbers-on-their-step-counter-2ce66b0e2e4f?source=rss------android-5",
+    "date": "2026-12-14",
+    "source_id": "medium-android-tag",
+    "excerpt": "You install a step counter on your mother’s or father’s phone. A week later they stop opening it. The numbers are small, there is an ad… Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "80dcf36b890a5bc2",
+    "title": "Setting Up a New Snapchat Account That Does Not Get Locked",
+    "url": "https://medium.com/@phonefarmplaybook/setting-up-a-new-snapchat-account-that-does-not-get-locked-379879ae879a?source=rss------android-5",
+    "date": "2026-12-14",
+    "source_id": "medium-android-tag",
+    "excerpt": "Why new Snapchat accounts get locked Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "0fac7c9b06bbff95",
+    "title": "A holiday gift for a student: a phone that makes it through the semester",
+    "url": "https://medium.com/@zhomart_98379/a-holiday-gift-for-a-student-a-phone-that-makes-it-through-the-semester-63a39056f9fc?source=rss------android-5",
+    "date": "2026-12-14",
+    "source_id": "medium-android-tag",
+    "excerpt": "This article was prepared with the help of AI and reviewed by the Adgicx.com team. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "80e39f42556b6c99",
+    "title": "A holiday gift for coworkers: useful, inexpensive and not awkward",
+    "url": "https://medium.com/@zhomart_98379/a-holiday-gift-for-coworkers-useful-inexpensive-and-not-awkward-d43d11f45365?source=rss------android-5",
+    "date": "2026-12-14",
+    "source_id": "medium-android-tag",
+    "excerpt": "This article was prepared with the help of AI and reviewed by the Adgicx.com team. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "9a7730a4d2bae608",
+    "title": "A holiday gift for a friend: so they stop vanishing off the grid",
+    "url": "https://medium.com/@zhomart_98379/a-holiday-gift-for-a-friend-so-they-stop-vanishing-off-the-grid-fe2332df42fc?source=rss------android-5",
+    "date": "2026-12-14",
+    "source_id": "medium-android-tag",
+    "excerpt": "This article was prepared with the help of AI and reviewed by the Adgicx.com team. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "036d255f05fc7c8d",
+    "title": "I Built AI Agents That Take a Feature From Planning to PR Review: Here’s the Architecture",
+    "url": "https://medium.com/@sagarsingh531002/i-built-ai-agents-that-take-a-feature-from-planning-to-pr-review-heres-the-architecture-02a5e95daa3b?source=rss------android-5",
+    "date": "2026-12-14",
+    "source_id": "medium-android-tag",
+    "excerpt": "An Android engineer’s honest notes on what agents actually did well, where they confidently lied, and why humans still own every merge. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "f2a36d2c360de92e",
+    "title": "A holiday gift for the one you love: care that works every single day",
+    "url": "https://medium.com/@zhomart_98379/a-holiday-gift-for-the-one-you-love-care-that-works-every-single-day-8d4fc67740ad?source=rss------android-5",
+    "date": "2026-12-14",
+    "source_id": "medium-android-tag",
+    "excerpt": "This article was prepared with the help of AI and reviewed by the Adgicx.com team. Continue reading on Medium »",
     "date_uncertain": false,
     "summarized": false
   }
